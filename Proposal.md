@@ -11,6 +11,10 @@ Welcome to the Blow_Up_Just_Right wiki!
 ## Production ReadMe
 ### Github should include a Production ReadMe that includes an overview and technologies used. 
 
+# Wireframe
+
+<img width="1026" alt="Screen Shot 2020-12-07 at 4 35 30 PM" src="https://user-images.githubusercontent.com/62472030/101408690-c5db2000-38aa-11eb-845e-a2a8654b1e17.png">
+
 # Technologies and Technical Challenges 
 ## Canvas API
 
